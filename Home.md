@@ -1,3 +1,7 @@
 Welcome to the BAE305-Sp19-Lab5 wiki!
 # Summary
-During Lab 5 we were given several different prompts to use different code to make our Arduino perform different actions.
+During Lab 5 we were given several different prompts to use different code to make our Arduino perform different actions, such as controlling an LED light. 
+#Materials
+-Arduino, LED light, laptop, bread board
+# Assembly Procedures
+For the first step, we had to open the Arduino program on the computer. We then built a circuit that connected to an LED light. Afterwards we opened the Blink program and downloaded it to the Arduino. When ran, this prompted the LED light to begin blinking. 
